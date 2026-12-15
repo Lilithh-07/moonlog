@@ -5,4 +5,4 @@ Some things stay hidden in plain sight.
 
 I guess usernames really are fingerprints.
 
-ACUCTF{us3rn4m3s_4r3_f1ng3rpr1nts}
+ACUCTF{us3rn4m3s_4r3_r34lly_f1ng3rpr1nts}
